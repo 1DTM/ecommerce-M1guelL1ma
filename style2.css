@@ -1,0 +1,49 @@
+body {
+    background-color: #EEEDF0;
+    margin: 0;
+    width: 100%;
+}
+
+header {
+    text-align: center;
+    font-family: montserrat;
+    color: #181818;
+
+    h2 {
+        font-size: 16px;
+        background-color: #00AEFF;
+    }
+
+    h1 {
+        font-size: 24px;
+        background-color: #F9F9F9;
+    }
+}
+
+section {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F9F9F9;
+}
+main{
+    display: flex;
+    justify-content: center;
+}
+.div-direita,
+.div-esquerda {
+    width: 40%;
+}
+
+.box-color {
+    background-color: #F9F9F9;
+}
+
+.banner {
+    width: 90%;
+}
+.shoes{
+    width: 100px;
+    border-color: aliceblue;
+}
